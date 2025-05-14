@@ -21,4 +21,6 @@ TestShell
 17) Read Me File (업데이트 필요)
 18) Script 추가 테스트
 - (확인필요)
+19) Invalid Script 테스트
+- (확인필요)
 
